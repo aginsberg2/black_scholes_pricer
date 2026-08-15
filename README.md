@@ -9,4 +9,4 @@ Prices European calls and puts using the Black-Scholes formula:
 
 Inputs: spot price (S), strike (K), risk-free rate (r), time to expiry in years (T), and volatility (sigma).
 
-## Usage
+## Usage# black_scholes_pricer
