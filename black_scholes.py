@@ -53,5 +53,6 @@ def black_scholes_put(S, K, r, T, sigma):
 
 if __name__ == "__main__":
     # Textbook case: S=100, K=100, T=1, r=0.05, sigma=0.20
+    print("Call S&P", black_scholes_call(769.35, 769, 0.0384, 0.09041, 0.103295)) #S&P 500 (July30-Aug28 2026)
     print("Call", black_scholes_call(100, 100, 0.05, 1, 0.20))
     print("Put", black_scholes_put(100, 100, 0.05, 1, 0.20))
